@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        /* 全局样式重置与基础设置 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Times New Roman", serif; /* 偏复古的衬线字体，贴合魔法书风格 */
+        }
+
+        body {
+            background-color: #f8f2e4; /* 羊皮纸底色 */
+            color: #2c1608; /* 深棕文字主色 */
+            line-height: 1.6; /* 行高更易读 */
+            max-width: 1000px; /* 限制页面宽度，避免拉伸 */
+            margin: 0 auto; /* 页面居中 */
+            padding: 20px 30px;
+        }
+
+        /* 标题样式 */
+        h1 {
+            color: #8b4513; /* 鞍棕色，贴合魔法学院复古感 */
+            text-align: center; /* 居中显示 */
+            font-size: 2.2rem;
+            margin: 20px 0 30px;
+            text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.1); /* 轻微阴影增加层次感 */
+            border-bottom: 2px solid #d2b48c; /* 底部边框装饰 */
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #4682b4; /* 偏蓝的钢青色，替代原浅蓝更协调 */
+            font-size: 1.5rem;
+            margin: 25px 0 15px;
+            padding-left: 10px;
+            border-left: 4px solid #8b4513; /* 左侧短边框装饰 */
+        }
+
+        /* 图片样式 */
+        img {
+            display: block; /* 消除图片默认行内间隙 */
+            margin: 0 auto 20px; /* 图片居中 + 底部间距 */
+            border-radius: 8px; /* 圆角 */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* 阴影增加立体感 */
+            width: 300px; /* 修正原xp拼写错误，统一单位 */
+            height: auto; /* 保持图片比例 */
+        }
+
+        /* 段落样式 */
+        p {
+            color: #8b4513; /* 棕褐色，贴合羊皮纸文字 */
+            font-size: 1.05rem;
+            margin-bottom: 15px;
+        }
+
+        /* 特殊文本样式 */
+        strong {
+            color: #8b0000; /* 深红色强调 */
+            font-weight: bold;
+        }
+
+        em {
+            color: #2e8b57; /* 橄榄绿，突出座右铭 */
+            font-style: italic;
+        }
+
+        /* 核心ul（id=a）样式 */
+        #a {
+            color: #8b4513;
+            margin: 10px 0 10px 30px; /* 缩进更合理 */
+            list-style-type: "⚡ "; /* 魔法闪电自定义列表符号 */
+        }
+
+        /* 普通列表样式 */
+        ul {
+            margin: 10px 0 10px 40px;
+            list-style-type: "✦ "; /* 星芒自定义列表符号 */
+        }
+
+        /* 嵌套列表样式（技能部分） */
+        ul ul {
+            list-style-type: "✧ "; /* 小星芒区分嵌套列表 */
+            margin-left: 20px;
+            color: #5a3921; /* 稍浅的棕色，层次更清晰 */
+        }
+
+        /* 有序列表（近期计划） */
+        ol {
+            margin: 10px 0 10px 40px;
+            list-style-type: decimal-leading-zero; /* 01, 02 格式更精致 */
+        }
+
+        /* 链接样式（魔法站点） */
+        a {
+            color: #4169e1; /* 皇家蓝 */
+            text-decoration: none; /* 去掉默认下划线 */
+            border-bottom: 1px dashed #4169e1; /* 虚线下划线更灵动 */
+        }
+
+        /* 链接hover效果 */
+        a:hover {
+            color: #8b0000;
+            border-bottom: 1px solid #8b0000; /* 悬停变实线 */
+            transition: all 0.3s ease; /* 过渡动画更丝滑 */
+        }
+
+        /* 表格样式 */
+        table {
+            width: 80%; /* 表格宽度适配 */
+            margin: 20px auto; /* 表格居中 */
+            border-collapse: collapse; /* 合并边框 */
+            background-color: #fff; /* 表格白底对比 */
+            border-radius: 8px;
+            overflow: hidden; /* 配合圆角 */
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        th {
+            background-color: #8b4513; /* 表头深棕色 */
+            color: #fff; /* 表头白色文字 */
+            padding: 12px;
+            text-align: left;
+        }
+
+        td {
+            padding: 10px 12px;
+            border-bottom: 1px solid #d2b48c; /* 单元格分隔线 */
+        }
+
+        /* 表格行hover效果 */
+        tr:hover {
+            background-color: #f5e8d5; /* 悬停浅棕色背景 */
+        }
+    </style>
+</head>
+<body>
+<h1>欢迎来到罗恩赫敏的主页</h1>
+<h2>关于我们</h2>
+<img src="hp.jpeg" alt="罗赫" width="300xp">
+<p>大家好！我们是<strong>罗恩・韦斯莱 & 赫敏・格兰杰</strong>，霍格沃茨魔法学校格兰芬多学院的学生（目前在读七年级）。<br>
+<ul id="a">
+    <li>罗恩：“我擅长搞点‘紧急魔法小补丁’，还有…… 呃， chess（巫师棋）算吗？座右铭是<em>‘朋友永远比魔杖靠谱’！</em>”</li>
+    <li>赫敏：“我是年级榜首常驻选手，热衷‘规则内的最优解’，座右铭是<em>‘《霍格沃茨：一段校史》里没写的，我来补全’。</em>”</li>
+</ul>
+</p>
+<h2>我们的技能</h2>
+<ul>
+    <li>赫敏的专长：
+    <ul>
+        <li>咒语精准度 MAX（尤其擅长防御系 / 治疗系）</li>
+            <li>魔法史 / 魔咒学 “活词典”（能背出《标准咒语》全 7 册重点）</li>
+            <li>时间转换器 “时间管理大师”（已合法持证）</li>
+           <li> 家养小精灵权益 “辩护律师”</li>
+    </ul></li>
+    <li>罗恩专长：
+        <ul>
+            <li>巫师棋职业级玩家（曾赢过魔法部官员的棋谱）</li>
+            <li>“绝境整活型” 咒语使用者（比如用 “蝙蝠精魔咒” 救场）</li>
+            <li>韦斯莱家 “陋居生存技巧”（能精准避开妈妈的吼叫信）</li>
+            <li>情绪稳定器（赫敏炸毛时的 “降温 buff”）</li>
+
+        </ul>
+    </li>
+</ul>
+<h2>我们的近期计划</h2>
+<ol>
+    <li>帮哈利搞定 “黑魔法防御术” 的实战训练（带罗恩当 “移动靶”）</li>
+    <li>整理《魔法法律基础》笔记（赫敏写，罗恩负责 “画重点时别把墨水洒上去”）</li>
+    <li>研发 “防吐真剂的巧克力蛙包装”（罗恩的 idea：“至少能边被审边吃零食”）</li>
+    <li>完成 “家养小精灵劳动权益” 的校报专题（赫敏主笔，罗恩负责采访厨房小精灵）</li>
+</ol>
+<h2>我们的常逛的魔法站点</h2>
+<ul>
+   <li><a href="https://www.bilibili.com/video/BV1xksje1EDf/?spm_id_from=333.337.search-card.all.click&vd_source=d7e3df56ca3c9c36f19d24351d6bd0ed">罗赫成长vlog</a></li>
+    <li><a href="https://www.bilibili.com/video/BV1y39oYgEHq/?spm_id_from=333.337.search-card.all.click&vd_source=d7e3df56ca3c9c36f19d24351d6bd0ed">魔药术语及理论</a></li>
+    <li><a href="https://www.bilibili.com/video/BV16nixBhEpc/?spm_id_from=333.1391.0.0&vd_source=d7e3df56ca3c9c36f19d24351d6bd0ed">霍金斯小镇的朋友们</a></li>
+</ul>
+
+<table border="1xp">
+    <tr>
+        <th>联系方式</th>
+        <th>内容</th>
+    </tr>
+    <tr>
+        <td>猫头鹰信箱</td>
+        <td>格兰芬多公共休息室・第 7 个靠壁炉的猫头鹰架</td>
+    </tr>
+    <tr>
+        <td>活点地图定位</td>
+        <td>“图书馆”（赫敏）/“魁地奇球场看台”（罗恩）</td>
+    </tr>
+    </table>
+<h2>给我们留言</h2>
+
+</body>
+</html>
